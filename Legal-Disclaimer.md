@@ -1,0 +1,3 @@
+# Legal Disclaimer
+
+This software is provided “as is,” without warranty of any kind, express or implied. Use of this tool and the data it produces is at your own risk. The authors and contributors are not responsible for any loss, damage, or consequences resulting from the use of this software or its outputs, including but not limited to operational, financial, or safety impacts. This tool is not certified for use in life-critical or aviation navigation applications. Always verify results with official sources and exercise appropriate judgment.
